@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/ritwikchincholkar07/leetcode/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/ritwikchincholkar07/leetcode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ritwikchincholkar07/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Sorting
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/ritwikchincholkar07/leetcode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/ritwikchincholkar07/leetcode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/ritwikchincholkar07/leetcode/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/ritwikchincholkar07/leetcode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/ritwikchincholkar07/leetcode/tree/master/0189-rotate-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ritwikchincholkar07/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2235-add-two-integers](https://github.com/ritwikchincholkar07/leetcode/tree/master/2235-add-two-integers) |
@@ -204,4 +206,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/ritwikchincholkar07/leetcode/tree/master/0069-sqrtx) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/ritwikchincholkar07/leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
