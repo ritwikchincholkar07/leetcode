@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/ritwikchincholkar07/leetcode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/ritwikchincholkar07/leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/ritwikchincholkar07/leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/ritwikchincholkar07/leetcode/tree/master/0013-roman-to-integer) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/ritwikchincholkar07/leetcode/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/ritwikchincholkar07/leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/ritwikchincholkar07/leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0206-reverse-linked-list](https://github.com/ritwikchincholkar07/leetcode/tree/master/0206-reverse-linked-list) |
@@ -193,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/ritwikchincholkar07/leetcode/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/ritwikchincholkar07/leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/ritwikchincholkar07/leetcode/tree/master/0206-reverse-linked-list) |
 ## Stack
